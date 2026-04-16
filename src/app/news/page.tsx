@@ -16,13 +16,13 @@ export default async function NewsPage() {
             お知らせ
           </h1>
           <p className="max-w-2xl text-sm text-slate-600 md:text-base">
-            設備導入や採用情報など、辰和運輸からのお知らせを掲載しています。
+            工事のお知らせや会社情報など、藤川アルミ工業からのお知らせを掲載しています。
           </p>
         </header>
 
         {/* 一覧 */}
         <section className="space-y-6">
-          <div className="overflow-hidden rounded-2xl border border-[#d5e3d5] bg-[#f5faf5] shadow-sm">
+          <div className="overflow-hidden rounded-2xl border border-[#d5e3ff] bg-[#f5f8ff] shadow-sm">
             <div className="divide-y divide-slate-200">
               {news.map((n) => {
                 const category = n.fields.category || "お知らせ";
@@ -41,7 +41,7 @@ export default async function NewsPage() {
                         {date && (
                           <span className="font-semibold">{date}</span>
                         )}
-                        <span className="inline-flex items-center rounded-full bg-[#006400] px-3 py-1 text-[11px] font-semibold tracking-wide text-white">
+                        <span className="inline-flex items-center rounded-full bg-primary px-3 py-1 text-[11px] font-semibold tracking-wide text-white">
                           {category}
                         </span>
                       </div>

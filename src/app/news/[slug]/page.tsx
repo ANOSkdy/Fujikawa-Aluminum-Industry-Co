@@ -40,7 +40,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
         <header className="space-y-3">
           <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500">
             {date && <span className="font-semibold">{date}</span>}
-            <span className="inline-flex items-center rounded-full bg-[#006400] px-3 py-1 text-[11px] font-semibold tracking-wide text-white">
+            <span className="inline-flex items-center rounded-full bg-primary px-3 py-1 text-[11px] font-semibold tracking-wide text-white">
               {category}
             </span>
           </div>

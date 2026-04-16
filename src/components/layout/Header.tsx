@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 
 const navItems = [
@@ -17,11 +18,16 @@ export function Header() {
   return (
     <header className="sticky top-0 z-30 bg-white/90 backdrop-blur shadow-sm">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        {/* 左端：社名 */}
+        {/* 左端：ロゴ＋社名 */}
         <Link href="/" className="flex items-center gap-3">
-          <span className="text-lg font-bold tracking-tight text-slate-900">
-            株式会社藤川アルミ工業
-          </span>
+          <div className="relative h-10 w-40 shrink-0">
+            <Image
+              src="/images/logo.svg"
+              alt="株式会社藤川アルミ工業"
+              fill
+              className="object-contain object-left"
+            />
+          </div>
         </Link>
 
         {/* PCナビ */}

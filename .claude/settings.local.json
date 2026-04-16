@@ -7,7 +7,14 @@
       "Bash(ls /c/dev/fujikawa_alumi/.env*)",
       "Bash(pnpm lint:*)",
       "Bash(pnpm build:*)",
-      "Bash(git config:*)"
+      "Bash(git config:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git stash:*)",
+      "Bash(git push:*)",
+      "Bash(git fetch:*)",
+      "Bash(ls /c/dev/fujikawa_alumi/src/app/icon*)",
+      "Bash(ls /c/dev/fujikawa_alumi/public/favicon*)",
+      "Bash(git remote:*)"
     ]
   }
 }

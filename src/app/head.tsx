@@ -60,12 +60,12 @@ export default function Head() {
       <meta property="og:description" content={defaultDescription} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={baseUrl} />
-      <meta property="og:image" content={`${baseUrl}/images/ogp.jpg`} />
+      <meta property="og:image" content={`${baseUrl}/images/ogp.svg`} />
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={defaultTitle} />
       <meta name="twitter:description" content={defaultDescription} />
-      <meta name="twitter:image" content={`${baseUrl}/images/ogp.jpg`} />
+      <meta name="twitter:image" content={`${baseUrl}/images/ogp.svg`} />
 
       {/* 構造化データ（JSON-LD） */}
       <script

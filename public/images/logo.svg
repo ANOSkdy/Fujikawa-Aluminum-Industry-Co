@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" fill="none">
+  <!-- Window/sash frame motif -->
+  <rect x="2" y="2" width="36" height="36" rx="4" fill="#0047AB"/>
+  <!-- Vertical center bar (sash motif) -->
+  <rect x="18" y="6" width="2" height="28" fill="white" opacity="0.9"/>
+  <!-- Horizontal center bar -->
+  <rect x="6" y="18" width="28" height="2" fill="white" opacity="0.9"/>
+  <!-- Corner accents -->
+  <rect x="6" y="6" width="10" height="10" rx="1" fill="white" opacity="0.25"/>
+  <rect x="24" y="6" width="10" height="10" rx="1" fill="white" opacity="0.25"/>
+  <rect x="6" y="24" width="10" height="10" rx="1" fill="white" opacity="0.25"/>
+  <rect x="24" y="24" width="10" height="10" rx="1" fill="white" opacity="0.25"/>
+  <!-- Company name text -->
+  <text x="48" y="16" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif" font-size="11" font-weight="700" fill="#0f172a">株式会社</text>
+  <text x="48" y="32" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif" font-size="13" font-weight="700" fill="#0047AB">藤川アルミ工業</text>
+</svg>
