@@ -1,13 +1,12 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 
 export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    // フッター全体はプライマリグリーン
     <footer
       className="mt-16 text-slate-50"
-      style={{ backgroundColor: "#006400" }}
+      style={{ backgroundColor: "#0047AB" }}
     >
       <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
         {/* 上段：お問い合わせ / 採用 CTA */}
@@ -16,17 +15,16 @@ export function Footer() {
           <section>
             <h2 className="text-2xl font-bold md:text-3xl">お問い合わせ</h2>
             <p className="mt-4 text-sm leading-relaxed md:text-base">
-              サービスに関するご質問や、取材・パートナーシップのご相談などは
+              工事のご相談・お見積りや、サッシ・建具工事に関するお問い合わせは
               こちらからお気軽にご連絡ください。
             </p>
             <Link
               href="/contact"
               className="mt-8 inline-flex items-center gap-4"
             >
-              {/* ★ アイコン文字色を #006400 で固定 */}
               <span
                 className="flex h-16 w-16 items-center justify-center rounded-full bg-white text-2xl shadow-lg shadow-black/20 md:h-20 md:w-20"
-                style={{ color: "#006400" }}
+                style={{ color: "#0047AB" }}
               >
                 →
               </span>
@@ -40,17 +38,16 @@ export function Footer() {
           <section className="md:border-l md:border-white/30 md:pl-12">
             <h2 className="text-2xl font-bold md:text-3xl">採用について</h2>
             <p className="mt-4 text-sm leading-relaxed md:text-base">
-              チームのビジョンに共感し、共に前進できる仲間を探しています。
-              一緒に働いてみませんか？
+              共に地域の建設現場を支える仲間を募集しています。
+              採用に関するお問い合わせもお気軽にどうぞ。
             </p>
             <Link
               href="/recruit"
               className="mt-8 inline-flex items-center gap-4"
             >
-              {/* ★ 採用アイコンも #006400 */}
               <span
                 className="flex h-16 w-16 items-center justify-center rounded-full bg-white text-2xl shadow-lg shadow-black/20 md:h-20 md:w-20"
-                style={{ color: "#006400" }}
+                style={{ color: "#0047AB" }}
               >
                 ⧉
               </span>
@@ -63,24 +60,24 @@ export function Footer() {
 
         {/* 中段：会社情報 */}
         <div className="mt-14 space-y-3">
-          <div className="text-xl font-bold md:text-2xl">株式会社辰和運輸</div>
+          <div className="text-xl font-bold md:text-2xl">株式会社藤川アルミ工業</div>
           <p className="text-sm md:text-base">
-            〒061-1433 北海道恵庭市北柏木町5丁目2-1
+            〒003-0835 北海道札幌市白石区北郷5条7丁目2-38
           </p>
           <p className="text-sm md:text-base">
-            TEL：0123-33-5273　FAX：0123-33-5287
+            TEL：011-873-1044　FAX：011-873-0939
           </p>
         </div>
 
         {/* 下段：コピーライト＋フッターナビ */}
         <div className="mt-8 border-t border-white/25 pt-4 text-xs text-slate-100/90 md:flex md:items-center md:justify-between">
-          <p>© {year} 株式会社辰和運輸</p>
+          <p>© {year} 株式会社藤川アルミ工業</p>
           <nav className="mt-3 flex flex-wrap gap-4 md:mt-0 md:justify-end">
             <Link href="/company" className="hover:underline">
               事業内容
             </Link>
             <Link href="/service" className="hover:underline">
-              車両紹介
+              事業案内
             </Link>
             <Link href="/news" className="hover:underline">
               お知らせ

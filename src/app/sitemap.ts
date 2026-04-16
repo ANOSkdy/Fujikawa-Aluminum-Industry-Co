@@ -1,7 +1,7 @@
 ﻿import type { MetadataRoute } from "next";
 
 const baseUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://sinwaunyu.jp";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://fujikawa-alumi.jp";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

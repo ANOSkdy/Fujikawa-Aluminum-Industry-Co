@@ -20,7 +20,7 @@ export default async function RecruitDetailPage({
   const f = record.fields;
 
   const employmentType = f.employment_type ?? "正社員";
-  const location = f.location ?? "北海道恵庭市";
+  const location = f.location ?? "北海道札幌市白石区";
   const workTime = f.work_time ?? "";
   const holiday = f.holiday ?? "";
   const salaryMin = f.salary_min;
@@ -58,7 +58,7 @@ export default async function RecruitDetailPage({
         {/* ヘッダー */}
         <header className="space-y-3">
           <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500">
-            <span className="inline-flex items-center rounded-full bg-[#006400] px-3 py-1 text-[11px] font-semibold tracking-wide text-white">
+            <span className="inline-flex items-center rounded-full bg-[#0047AB] px-3 py-1 text-[11px] font-semibold tracking-wide text-white">
               {employmentType}
             </span>
             <span className="text-xs text-slate-700">{location}</span>
@@ -73,7 +73,7 @@ export default async function RecruitDetailPage({
           <dl className="space-y-3 text-sm text-slate-800">
             {salaryText && (
               <div className="flex flex-col gap-1 md:flex-row md:gap-4">
-                <dt className="w-24 shrink-0 font-semibold text-[#006400]">
+                <dt className="w-24 shrink-0 font-semibold text-[#0047AB]">
                   給与
                 </dt>
                 <dd>{salaryText}</dd>
@@ -81,7 +81,7 @@ export default async function RecruitDetailPage({
             )}
             {workTime && (
               <div className="flex flex-col gap-1 md:flex-row md:gap-4">
-                <dt className="w-24 shrink-0 font-semibold text-[#006400]">
+                <dt className="w-24 shrink-0 font-semibold text-[#0047AB]">
                   勤務時間
                 </dt>
                 <dd>{workTime}</dd>
@@ -89,7 +89,7 @@ export default async function RecruitDetailPage({
             )}
             {holiday && (
               <div className="flex flex-col gap-1 md:flex-row md:gap-4">
-                <dt className="w-24 shrink-0 font-semibold text-[#006400]">
+                <dt className="w-24 shrink-0 font-semibold text-[#0047AB]">
                   休日
                 </dt>
                 <dd>{holiday}</dd>
@@ -97,7 +97,7 @@ export default async function RecruitDetailPage({
             )}
             {f.contact_email && (
               <div className="flex flex-col gap-1 md:flex-row md:gap-4">
-                <dt className="w-24 shrink-0 font-semibold text-[#006400]">
+                <dt className="w-24 shrink-0 font-semibold text-[#0047AB]">
                   連絡先
                 </dt>
                 <dd>

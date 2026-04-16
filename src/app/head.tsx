@@ -1,50 +1,43 @@
-﻿const siteName = "株式会社辰和運輸";
+const siteName = "株式会社藤川アルミ工業";
 const defaultTitle =
-  "株式会社辰和運輸 | 北海道恵庭市の運送・物流・産業廃棄物収集運搬";
+  "株式会社藤川アルミ工業 | 北海道札幌市のアルミサッシ加工・建具工事";
 const defaultDescription =
-  "株式会社辰和運輸は、北海道恵庭市を拠点に札幌圏・道内一円の一般貨物輸送・重機輸送・産業廃棄物収集運搬を行う運送会社です。安全第一の輸送体制で、建設資材・機械・産廃の運搬をトータルにサポートします。";
+  "株式会社藤川アルミ工業は、北海道札幌市白石区を拠点にアルミサッシ加工・取付、ビル用・住宅用サッシ施工、建具工事を行う専門会社です。1973年創業、地域に根ざした確かな施工をご提供します。";
 
 // デプロイ先の本番 URL を .env で指定しておくと安全
-// NEXT_PUBLIC_SITE_URL がなければ sinwaunyu.jp を既定値に
+// NEXT_PUBLIC_SITE_URL がなければ暫定ドメインを既定値に
 const baseUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://sinwaunyu.jp";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://fujikawa-alumi.jp";
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "MovingCompany",
+  "@type": "GeneralContractor",
   name: siteName,
   url: baseUrl,
   description: defaultDescription,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "北柏木町5丁目2-1",
-    addressLocality: "恵庭市",
+    streetAddress: "北郷5条7丁目2-38",
+    addressLocality: "札幌市白石区",
     addressRegion: "北海道",
-    postalCode: "061-1433",
+    postalCode: "003-0835",
     addressCountry: "JP",
   },
-  telephone: "+81-123-33-5273",
-  areaServed: [
-    "札幌市",
-    "恵庭市",
-    "千歳市",
-    "北広島市",
-    "江別市",
-    "北海道全域",
-  ],
-  sameAs: [
-    // あれば公式サイトや SNS を追加
-    "https://sinwaunyu.jp",
-  ],
-  // 主なサービス概要
+  telephone: "+81-11-873-1044",
+  areaServed: ["札幌市", "北海道"],
+  sameAs: [baseUrl],
   makesOffer: [
     {
       "@type": "Offer",
-      name: "一般貨物自動車運送事業",
+      name: "アルミサッシ加工・取付",
     },
     {
       "@type": "Offer",
-      name: "産業廃棄物収集運搬業",
+      name: "ビル用サッシ・住宅用サッシ",
+    },
+    {
+      "@type": "Offer",
+      name: "建具工事",
     },
   ],
 };
@@ -54,10 +47,9 @@ export default function Head() {
     <>
       <title>{defaultTitle}</title>
       <meta name="description" content={defaultDescription} />
-      {/* キーワードメタ（主要検索エンジンではほぼ無視されますが補助的に設定） */}
       <meta
         name="keywords"
-        content="株式会社辰和運輸, 北海道, 恵庭市, 札幌, 運送, 物流, トラック, 重機輸送, 産業廃棄物収集運搬, 一般貨物自動車運送事業"
+        content="株式会社藤川アルミ工業, 北海道, 札幌市, 白石区, アルミサッシ, 建具工事, ビル用サッシ, 住宅用サッシ, サッシ加工, 取付工事"
       />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <meta name="format-detection" content="telephone=no" />
@@ -68,7 +60,6 @@ export default function Head() {
       <meta property="og:description" content={defaultDescription} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={baseUrl} />
-      {/* サムネイル画像を用意したら差し替え 例: /images/ogp.jpg */}
       <meta property="og:image" content={`${baseUrl}/images/ogp.jpg`} />
 
       <meta name="twitter:card" content="summary_large_image" />

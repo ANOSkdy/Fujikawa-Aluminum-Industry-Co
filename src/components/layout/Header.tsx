@@ -1,13 +1,11 @@
-﻿"use client";
+"use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useState } from "react";
 
-// 「会社情報」は除外
 const navItems = [
   { href: "/company", label: "事業内容" },
-  { href: "/service", label: "車両紹介" },
+  { href: "/service", label: "事業案内" },
   { href: "/news", label: "お知らせ" },
   { href: "/recruit", label: "採用情報" },
   { href: "/contact", label: "お問い合わせ" },
@@ -19,18 +17,10 @@ export function Header() {
   return (
     <header className="sticky top-0 z-30 bg-white/90 backdrop-blur shadow-sm">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        {/* 左端：ロゴ＋社名 */}
+        {/* 左端：社名 */}
         <Link href="/" className="flex items-center gap-3">
-          <div className="relative h-10 w-10 overflow-hidden rounded-full bg-white">
-            <Image
-              src="/images/logo_sinwa.png"
-              alt="株式会社辰和運輸ロゴ"
-              fill
-              className="object-contain"
-            />
-          </div>
           <span className="text-lg font-bold tracking-tight text-slate-900">
-            株式会社辰和運輸
+            株式会社藤川アルミ工業
           </span>
         </Link>
 

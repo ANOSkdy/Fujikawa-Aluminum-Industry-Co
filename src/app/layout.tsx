@@ -4,9 +4,9 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "北海道恵庭市の物流会社 | 物流・産業廃棄物収集運搬",
+  title: "株式会社藤川アルミ工業 | 北海道札幌市のアルミサッシ加工・建具工事",
   description:
-    "北海道恵庭市を拠点に、道内一円の物流・産業廃棄物収集運搬を行う会社の公式サイトです。",
+    "株式会社藤川アルミ工業は、北海道札幌市白石区を拠点にアルミサッシ加工・取付および建具工事を行う会社の公式サイトです。",
 };
 
 export default function RootLayout({

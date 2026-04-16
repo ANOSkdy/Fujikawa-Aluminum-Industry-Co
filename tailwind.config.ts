@@ -9,9 +9,9 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: "#006400",       // プライマリカラー
-        "primary-dark": "#004b00",
-        "primary-light": "#e0f0e0",
+        primary: "#0047AB",       // プライマリカラー（コーポレートブルー）
+        "primary-dark": "#003580",
+        "primary-light": "#e0eeff",
       },
     },
   },
